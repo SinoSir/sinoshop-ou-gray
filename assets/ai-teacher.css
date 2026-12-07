@@ -74,6 +74,13 @@
 
 /* ── 听读按钮组 ───────────────────────────────────────────── */
 .ai-tts{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;margin-left:10px;vertical-align:middle}
+/* 移动端：summary 行改为弹性布局，三键独占一行，不挤压题目文字 */
+@media (max-width:640px){
+  summary{display:flex;flex-wrap:wrap;align-items:flex-start;gap:4px}
+  summary .ai-q{flex:1 1 100%;min-width:0}
+  summary .ai-tts{flex:0 0 100%;margin-left:0;margin-top:2px;gap:8px}
+  summary .ai-tts .ai-tts-btn{padding:7px 14px;font-size:13px}
+}
 .ai-tts .ai-tts-state{font-size:11.5px;color:var(--dim);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;white-space:nowrap}
 .ai-tts .ai-tts-warn{color:#b3541e}
 .ai-tts-btn{
